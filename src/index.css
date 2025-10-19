@@ -1,0 +1,171 @@
+body{
+  background-color: rgb(122, 117, 117);
+}
+h1{
+  text-align: center;
+  background-color: gold;
+  color: white;
+}
+
+p{
+  margin-top: 300px;
+  text-align: center;
+}
+
+nav {
+  background-color: #ff9800; 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  height: 60px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+nav h1 {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  margin: 0;
+}
+
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex: 1;
+  justify-content: center; 
+  margin: 0;
+  padding: 0;
+}
+
+
+nav ul li {
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+  border-right: 2px solid white;
+}
+
+
+nav ul li:last-child {
+  border-right: none;
+}
+
+
+nav ul li a {
+  text-decoration: none;
+  text-align: center;
+  margin-left: 100px;
+  color: white;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+
+nav ul li a:hover {
+  color: #222;
+}
+
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    padding: 10px 20px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  nav ul li {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  nav ul li:last-child {
+    border-bottom: none;
+  }
+}
+
+.fill {
+  margin-top: 20px;
+  width: 400px;
+  margin: 40px auto; 
+  background-color: white;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.fill label {
+  display: block;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.fill input[type="text"],
+.fill input[type="password"],
+.fill input[type="email"] {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.fill input:focus {
+  border-color: #ff9800;
+  box-shadow: 0 0 6px rgba(255, 152, 0, 0.4);
+}
+
+
+.fill form br {
+  display: none; 
+}
+
+.fill form div {
+  margin-bottom: 20px;
+}
+
+
+.fill button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background-color: #ff9800;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.fill button:hover {
+  background-color: #e68900;
+}
+
+
+.fill button:active {
+  transform: scale(0.98);
+}
+
+
+.logo {
+  height: 40px;
+  width: 40px;
+  object-fit: contain;
+  border-radius: 50%; 
+}
